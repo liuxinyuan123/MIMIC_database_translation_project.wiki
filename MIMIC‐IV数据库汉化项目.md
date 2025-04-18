@@ -23,25 +23,12 @@ Trials）开发，目前很多科研项目都用到了mimic数据库，但由于
 ## 官方MIMIC数据库的说明
 官网：https://physionet.org/content/mimiciv/3.1/
 
-### 背景介绍
- **[英文原版背景介绍](./背景介绍/MIMIC数据文档（英文版）.md)**
-
- **[中英文混合版背景介绍](./背景介绍/MIMIC数据文档（中英文混合版）.md)**
-
-**[中文翻译版背景介绍](./背景介绍/MIMIC数据文档（中文版）.md)**
-
-### 说明文档
-
-**[英文版说明文档](./说明文档/说明文档（英文版）.md)**
-
-**[中英文混合版说明文档](./说明文档/说明文档（中英文混合版）.md)**
-
-**[中文版说明文档](./说明文档/说明文档（中文版）.md)**
-
 ------
 
 ## 项目介绍
-这是一个基于mimic iv数据库的一个数据挖掘相关的科研项目源代码。
+这是一个基于mimic iv数据库的汉化项目源代码。
+
+### [本项目链接](https://github.com/liuxinyuan123/MIMIC_database_translation_project)
 
 ## 软件准备
 postgresql数据库16.0版本及以上。
@@ -52,6 +39,7 @@ https://www.postgresql.org/download/
 
 ## 运行环境
 windows 10, 64位。
+
 windows 11, 64位。
 
 ## 安装教程
